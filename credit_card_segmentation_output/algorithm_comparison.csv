@@ -1,0 +1,4 @@
+Algorithm,Final Hyperparameters,Clusters Found,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Index,% Points Classified as Noise
+K-Means,"k=3, init='k-means++', n_init=20, max_iter=500, random_state=42",3,0.20511003850992512,1.6608566580875557,1748.1535821750238,0.0
+Agglomerative,"n_clusters=4, linkage='average'",4,0.8202190605601355,0.3155135893703537,193.2701303484878,0.0
+DBSCAN,"eps=0.5, min_samples=10, metric='euclidean'",8,0.5823139579032625,0.5336933202491669,744.1599742606633,94.36871508379888
